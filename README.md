@@ -3,28 +3,37 @@ A console-based Smart Home simulation built in C++ using Object-Oriented Program
 
 # Features
 Control smart devices (ON/OFF)
+
 Smart Light & Thermostat support
+
 Temperature control for thermostats
+
 Device status monitoring
+
 OOP-driven design with smart pointers
 
 # Tech & Concepts
 C++ (OOP)
 Inheritance & Polymorphism
+
 Abstract Classes
+
 shared_ptr
+
 STL (map, string)
 
-# Run Locally
-g++ smart_home.cpp -o smart_home
-./smart_home
+
 
 # Commands
 Command	Action
-toggle	Toggle device by ID
-status	View all devices
-exit	Quit program.
+
+toggle -	Toggle device by ID
+
+status - View all devices
+
+exit - Quit program.
 
 # Sample Devices
 light1 – Living Room Light
+
 thermo1 – Living Room Thermostat
